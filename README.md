@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-listing-page/"><img src="https://raw.githubusercontent.com/Larryveryhandsome/Larryveryhandsome/main/covers/tw-listing-page/cover.webp" alt="房仲物件介紹頁：填一個檔，就有自己的物件網站" width="100%"></a></p>
+
+<p align="center"><a href="https://larryveryhandsome.github.io/tw-listing-page/"><img alt="打開來用" src="https://img.shields.io/badge/%E2%96%B6%20%E6%89%93%E9%96%8B%E4%BE%86%E7%94%A8-1f7a63?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Property website template for agents: fill in one data file, get a home page, listings and reports.</sub></p>
+<!-- 門面結束 -->
+
 # tw-listing-page｜房仲物件介紹頁模板
 
 房仲想要一個「自己的」物件網站，通常只有兩條路：花錢請人做，或是只能貼平台連結。
@@ -13,6 +21,14 @@
 示範網站：<https://larryveryhandsome.github.io/tw-listing-page/>
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="https://raw.githubusercontent.com/Larryveryhandsome/Larryveryhandsome/main/covers/tw-listing-page/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="https://raw.githubusercontent.com/Larryveryhandsome/Larryveryhandsome/main/covers/tw-listing-page/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 適合誰
 
